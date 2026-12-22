@@ -1,0 +1,134 @@
+[
+  {
+    "project": "release",
+    "utc_hour": "2026-12-20T00Z",
+    "baseline_calls_cents": null,
+    "calls": 100,
+    "usd_cents": 1000,
+    "signals": {},
+    "score": 0,
+    "rotated": [],
+    "deployment_context": [],
+    "priority": "insufficient_history",
+    "evidence": []
+  },
+  {
+    "project": "release",
+    "utc_hour": "2026-12-20T01Z",
+    "baseline_calls_cents": null,
+    "calls": 100,
+    "usd_cents": 1000,
+    "signals": {},
+    "score": 0,
+    "rotated": [],
+    "deployment_context": [],
+    "priority": "insufficient_history",
+    "evidence": []
+  },
+  {
+    "project": "release",
+    "utc_hour": "2026-12-20T02Z",
+    "baseline_calls_cents": null,
+    "calls": 100,
+    "usd_cents": 1000,
+    "signals": {},
+    "score": 0,
+    "rotated": [],
+    "deployment_context": [],
+    "priority": "insufficient_history",
+    "evidence": []
+  },
+  {
+    "project": "release",
+    "utc_hour": "2026-12-20T03Z",
+    "baseline_calls_cents": [
+      100,
+      1000
+    ],
+    "calls": 12000,
+    "usd_cents": 120000,
+    "signals": {
+      "call_spike": 30,
+      "cost_spike": 30
+    },
+    "score": 60,
+    "rotated": [],
+    "deployment_context": [
+      "app"
+    ],
+    "priority": "review",
+    "evidence": [
+      "release-03-01",
+      "release-03-15"
+    ]
+  },
+  {
+    "project": "rotation",
+    "utc_hour": "2026-12-20T00Z",
+    "baseline_calls_cents": null,
+    "calls": 100,
+    "usd_cents": 1000,
+    "signals": {},
+    "score": 0,
+    "rotated": [],
+    "deployment_context": [],
+    "priority": "insufficient_history",
+    "evidence": []
+  },
+  {
+    "project": "rotation",
+    "utc_hour": "2026-12-20T01Z",
+    "baseline_calls_cents": null,
+    "calls": 100,
+    "usd_cents": 1000,
+    "signals": {},
+    "score": 0,
+    "rotated": [],
+    "deployment_context": [],
+    "priority": "insufficient_history",
+    "evidence": []
+  },
+  {
+    "project": "rotation",
+    "utc_hour": "2026-12-20T02Z",
+    "baseline_calls_cents": null,
+    "calls": 100,
+    "usd_cents": 1000,
+    "signals": {},
+    "score": 0,
+    "rotated": [],
+    "deployment_context": [],
+    "priority": "insufficient_history",
+    "evidence": []
+  },
+  {
+    "project": "rotation",
+    "utc_hour": "2026-12-20T03Z",
+    "baseline_calls_cents": [
+      100,
+      1000
+    ],
+    "calls": 12000,
+    "usd_cents": 120000,
+    "signals": {
+      "call_spike": 30,
+      "cost_spike": 30,
+      "identity_churn": 40
+    },
+    "score": 100,
+    "rotated": [
+      "svc-a",
+      "svc-b"
+    ],
+    "deployment_context": [],
+    "priority": "high",
+    "evidence": [
+      "rotation-03-00",
+      "rotation-03-01",
+      "rotation-03-02",
+      "rotation-03-10",
+      "rotation-03-11",
+      "rotation-03-12"
+    ]
+  }
+]

@@ -10,6 +10,7 @@ Each project explains what it does, where it is useful, how to run it, and what 
 | --- | --- | --- |
 | [Security Log Analyzer](security-log-analyzer/) | Detects bursts of failed authentication attempts and produces structured alerts. | Helps security teams prioritize suspicious login activity, investigate possible brute-force attempts and reduce manual log review. |
 | [File Integrity Monitor](file-integrity-monitor/) | Authenticates a baseline and detects added, missing, modified and permission-changed files. | Supports configuration assurance, post-change verification, SOC triage and offline critical infrastructure configuration checks. |
+| [LLMjacking Triage Monitor](labs/2026-12-22-llmjacking-monitor/) | Correlates AI usage, spend and identity churn. | Prioritises cloud incident investigations using synthetic audit events. |
 
 ## Working with the tools
 

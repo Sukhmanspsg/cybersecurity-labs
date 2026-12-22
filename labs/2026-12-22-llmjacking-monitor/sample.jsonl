@@ -1,0 +1,14 @@
+{"project": "release", "id": "release-00-15", "principal": "app", "kind": "usage", "time": "2026-12-20T00:15:00Z", "calls": 100, "usd_cents": 1000}
+{"project": "release", "id": "release-01-15", "principal": "app", "kind": "usage", "time": "2026-12-20T01:15:00Z", "calls": 100, "usd_cents": 1000}
+{"project": "release", "id": "release-02-15", "principal": "app", "kind": "usage", "time": "2026-12-20T02:15:00Z", "calls": 100, "usd_cents": 1000}
+{"project": "rotation", "id": "rotation-00-15", "principal": "app", "kind": "usage", "time": "2026-12-20T00:15:00Z", "calls": 100, "usd_cents": 1000}
+{"project": "rotation", "id": "rotation-01-15", "principal": "app", "kind": "usage", "time": "2026-12-20T01:15:00Z", "calls": 100, "usd_cents": 1000}
+{"project": "rotation", "id": "rotation-02-15", "principal": "app", "kind": "usage", "time": "2026-12-20T02:15:00Z", "calls": 100, "usd_cents": 1000}
+{"project": "release", "id": "release-03-01", "principal": "app", "kind": "deploy", "time": "2026-12-20T03:01:00Z"}
+{"project": "release", "id": "release-03-15", "principal": "app", "kind": "usage", "time": "2026-12-20T03:15:00Z", "calls": 12000, "usd_cents": 120000}
+{"project": "rotation", "id": "rotation-03-00", "principal": "svc-a", "kind": "create", "time": "2026-12-20T03:00:00Z"}
+{"project": "rotation", "id": "rotation-03-01", "principal": "svc-a", "kind": "usage", "time": "2026-12-20T03:01:00Z", "calls": 6000, "usd_cents": 60000}
+{"project": "rotation", "id": "rotation-03-02", "principal": "svc-a", "kind": "delete", "time": "2026-12-20T03:02:00Z"}
+{"project": "rotation", "id": "rotation-03-10", "principal": "svc-b", "kind": "create", "time": "2026-12-20T03:10:00Z"}
+{"project": "rotation", "id": "rotation-03-11", "principal": "svc-b", "kind": "usage", "time": "2026-12-20T03:11:00Z", "calls": 6000, "usd_cents": 60000}
+{"project": "rotation", "id": "rotation-03-12", "principal": "svc-b", "kind": "delete", "time": "2026-12-20T03:12:00Z"}
