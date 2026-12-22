@@ -6,7 +6,7 @@ Each project explains what it does, where it is useful, how to run it, and what 
 
 ## Penetration testing
 
-From March to June 2026, I worked on practical cybersecurity implementations and automated testing as part of my studies, covering ethical assessment, network service discovery, vulnerability analysis, web security and access-control concepts. The current portfolio contains independently reproducible implementations published from December 2026 onward, revisiting and extending those topics.
+From March to June 2026, I worked on practical cybersecurity implementations and automated testing as part of my studies, covering ethical assessment, network service discovery, vulnerability analysis, web security and access-control concepts. I revisited and extended this earlier work for the **22 December 2026** GitHub publication, with updated, independently reproducible implementations and automated tests.
 
 [Explore my Penetration Testing Portfolio](penetration-testing/) — my assessment methodology, junior-tester skills roadmap, verified evidence and remediation reports.
 

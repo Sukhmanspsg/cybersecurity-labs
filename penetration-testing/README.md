@@ -7,7 +7,7 @@ My approach is grounded in authorised testing, reproducible evidence and clear c
 ## Development timeline
 
 - **March–June 2026:** I worked on cybersecurity implementations and automated testing, alongside ethical testing methodologies, controlled network and web assessment, HTTP and session security, vulnerability analysis and security data analytics.
-- **December 2026 onward:** This portfolio revisits those topics with reproducible implementations, synthetic test environments, recorded results, remediation reports and automated tests. These published versions are current implementations, not archived copies of earlier coursework.
+- **22 December 2026 — updated and published on GitHub:** This portfolio revisits and extends my earlier work with current reproducible implementations, synthetic test environments, recorded results, remediation reports and automated tests.
 
 ## Demonstrated projects
 
