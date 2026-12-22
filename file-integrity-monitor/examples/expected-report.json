@@ -1,0 +1,20 @@
+{
+  "status": "drift",
+  "added": [
+    "unexpected.conf"
+  ],
+  "removed": [
+    "legacy.conf"
+  ],
+  "changed": [
+    {
+      "path": "service.conf",
+      "attributes": [
+        "sha256",
+        "size"
+      ]
+    }
+  ],
+  "baseline_files": 2,
+  "current_files": 2
+}

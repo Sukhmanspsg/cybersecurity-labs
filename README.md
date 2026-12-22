@@ -9,6 +9,7 @@ Each project explains what it does, where it is useful, how to run it, and what 
 | Project | What it does | Real-world application |
 | --- | --- | --- |
 | [Security Log Analyzer](security-log-analyzer/) | Detects bursts of failed authentication attempts and produces structured alerts. | Helps security teams prioritize suspicious login activity, investigate possible brute-force attempts and reduce manual log review. |
+| [File Integrity Monitor](file-integrity-monitor/) | Authenticates a baseline and detects added, missing, modified and permission-changed files. | Supports configuration assurance, post-change verification, SOC triage and offline critical infrastructure configuration checks. |
 
 ## Working with the tools
 
@@ -18,7 +19,13 @@ Run the Security Log Analyzer from the repository root:
 python security-log-analyzer/analyzer.py security-log-analyzer/data/sample.csv
 ```
 
-The project-specific README includes usage instructions, example output, technical design and testing details.
+Run the File Integrity Monitor using a disposable synthetic directory:
+
+```bash
+python file-integrity-monitor/examples/demo.py
+```
+
+The project-specific READMEs include usage instructions, example output, technical design and testing details.
 
 ## Engineering practices
 

@@ -1,4 +1,4 @@
-name: Python lab tests
+name: Python project tests
 
 on:
   push:
@@ -9,14 +9,15 @@ permissions:
   contents: read
 
 jobs:
-  security-log-analyzer:
+  project-tests:
     runs-on: ubuntu-latest
     strategy:
       matrix:
+        project: ["security-log-analyzer", "file-integrity-monitor"]
         python-version: ["3.10", "3.11", "3.12", "3.13"]
     defaults:
       run:
-        working-directory: security-log-analyzer
+        working-directory: ${{ matrix.project }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
