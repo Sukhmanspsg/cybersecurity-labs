@@ -1,8 +1,12 @@
 # Cybersecurity Tools & Projects
 
-A collection of practical Python security tools and cybersecurity projects designed to solve real-world problems in security monitoring, incident response, digital forensics and infrastructure automation.
+I use this portfolio to explore practical cybersecurity engineering, penetration-testing methodology, security monitoring, incident response, digital forensics and infrastructure automation.
 
 Each project explains what it does, where it is useful, how to run it, and what its limitations are. Source code, sample data, expected results and automated tests make each tool reproducible.
+
+## Penetration testing
+
+[Explore my Penetration Testing Portfolio](penetration-testing/) — my assessment methodology, junior-tester skills roadmap, verified evidence and remediation reports.
 
 ## Projects
 
@@ -11,6 +15,7 @@ Each project explains what it does, where it is useful, how to run it, and what 
 | [Security Log Analyzer](security-log-analyzer/) | Detects bursts of failed authentication attempts and produces structured alerts. | Helps security teams prioritize suspicious login activity, investigate possible brute-force attempts and reduce manual log review. |
 | [File Integrity Monitor](file-integrity-monitor/) | Authenticates a baseline and detects added, missing, modified and permission-changed files. | Supports configuration assurance, post-change verification, SOC triage and offline critical infrastructure configuration checks. |
 | [LLMjacking Triage Monitor](labs/2026-12-22-llmjacking-monitor/) | Correlates AI usage, spend and identity churn. | Prioritises cloud incident investigations using synthetic audit events. |
+| [API Object-Level Authorisation Assessment](penetration-testing/api-authorization-assessment/) | Compares expected and observed permissions across 16 fictional cases, then retests remediated policy. | Demonstrates access-control assessment, evidence-based reporting and remediation verification. |
 
 ## Working with the tools
 

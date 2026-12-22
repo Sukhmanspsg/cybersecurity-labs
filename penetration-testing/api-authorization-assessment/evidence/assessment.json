@@ -1,0 +1,186 @@
+{
+  "scope": "synthetic-in-process-only",
+  "total_cases": 16,
+  "original_passed": 9,
+  "original_failed": 7,
+  "revised_passed": 16,
+  "revised_failed": 0,
+  "cases": [
+    {
+      "case": "owner-read",
+      "actor": "alice",
+      "object": "doc-a",
+      "operation": "read",
+      "expected": 200,
+      "original": 200,
+      "revised": 200,
+      "original_pass": true,
+      "revised_pass": true
+    },
+    {
+      "case": "owner-update",
+      "actor": "alice",
+      "object": "doc-a",
+      "operation": "update",
+      "expected": 200,
+      "original": 200,
+      "revised": 200,
+      "original_pass": true,
+      "revised_pass": true
+    },
+    {
+      "case": "viewer-own-read",
+      "actor": "bob",
+      "object": "doc-b",
+      "operation": "read",
+      "expected": 200,
+      "original": 200,
+      "revised": 200,
+      "original_pass": true,
+      "revised_pass": true
+    },
+    {
+      "case": "viewer-own-update",
+      "actor": "bob",
+      "object": "doc-b",
+      "operation": "update",
+      "expected": 403,
+      "original": 200,
+      "revised": 403,
+      "original_pass": false,
+      "revised_pass": true
+    },
+    {
+      "case": "peer-read",
+      "actor": "alice",
+      "object": "doc-b",
+      "operation": "read",
+      "expected": 404,
+      "original": 200,
+      "revised": 404,
+      "original_pass": false,
+      "revised_pass": true
+    },
+    {
+      "case": "peer-update",
+      "actor": "alice",
+      "object": "doc-b",
+      "operation": "update",
+      "expected": 404,
+      "original": 200,
+      "revised": 404,
+      "original_pass": false,
+      "revised_pass": true
+    },
+    {
+      "case": "cross-tenant-read",
+      "actor": "alice",
+      "object": "doc-c",
+      "operation": "read",
+      "expected": 404,
+      "original": 200,
+      "revised": 404,
+      "original_pass": false,
+      "revised_pass": true
+    },
+    {
+      "case": "cross-tenant-update",
+      "actor": "chris",
+      "object": "doc-a",
+      "operation": "update",
+      "expected": 404,
+      "original": 200,
+      "revised": 404,
+      "original_pass": false,
+      "revised_pass": true
+    },
+    {
+      "case": "admin-same-tenant-read",
+      "actor": "north-admin",
+      "object": "doc-b",
+      "operation": "read",
+      "expected": 200,
+      "original": 200,
+      "revised": 200,
+      "original_pass": true,
+      "revised_pass": true
+    },
+    {
+      "case": "admin-same-tenant-update",
+      "actor": "north-admin",
+      "object": "doc-b",
+      "operation": "update",
+      "expected": 200,
+      "original": 200,
+      "revised": 200,
+      "original_pass": true,
+      "revised_pass": true
+    },
+    {
+      "case": "admin-cross-tenant-read",
+      "actor": "north-admin",
+      "object": "doc-c",
+      "operation": "read",
+      "expected": 404,
+      "original": 200,
+      "revised": 404,
+      "original_pass": false,
+      "revised_pass": true
+    },
+    {
+      "case": "admin-cross-tenant-update",
+      "actor": "north-admin",
+      "object": "doc-c",
+      "operation": "update",
+      "expected": 404,
+      "original": 200,
+      "revised": 404,
+      "original_pass": false,
+      "revised_pass": true
+    },
+    {
+      "case": "unknown-object",
+      "actor": "alice",
+      "object": "doc-missing",
+      "operation": "read",
+      "expected": 404,
+      "original": 404,
+      "revised": 404,
+      "original_pass": true,
+      "revised_pass": true
+    },
+    {
+      "case": "unknown-identity",
+      "actor": "unknown",
+      "object": "doc-a",
+      "operation": "read",
+      "expected": 401,
+      "original": 401,
+      "revised": 401,
+      "original_pass": true,
+      "revised_pass": true
+    },
+    {
+      "case": "invalid-action",
+      "actor": "alice",
+      "object": "doc-a",
+      "operation": "delete",
+      "expected": 400,
+      "original": 400,
+      "revised": 400,
+      "original_pass": true,
+      "revised_pass": true
+    },
+    {
+      "case": "anonymous",
+      "actor": null,
+      "object": "doc-a",
+      "operation": "read",
+      "expected": 401,
+      "original": 401,
+      "revised": 401,
+      "original_pass": true,
+      "revised_pass": true
+    }
+  ]
+}
