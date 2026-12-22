@@ -1,7 +1,7 @@
 # Security and responsible use
 
-These labs are for local educational use with synthetic or expressly authorized data. Do not commit secrets, real user data, client logs, or company information.
+These projects are intended for local security analysis using synthetic data or data you are expressly authorized to process. Do not commit credentials, real user data, client logs or confidential information.
 
-If you identify a security issue in the code, use GitHub's private vulnerability reporting if enabled, or open an issue describing the problem without exposing secrets or personal information. Do not test against systems you do not have permission to access.
+If you identify a security issue in the code, use GitHub's private vulnerability reporting if enabled, or open an issue describing the problem without exposing sensitive information. Do not test against systems without permission.
 
-The tools are educational prototypes and must not be relied on as production security controls.
+Validate any tool for your specific environment before relying on it as a production security control.
