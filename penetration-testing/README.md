@@ -4,6 +4,11 @@ I am building a practical security assessment portfolio focused on junior penetr
 
 My approach is grounded in authorised testing, reproducible evidence and clear communication. I am particularly interested in application and API security, infrastructure assessment and the connection between defensive engineering and offensive security methodology.
 
+## Development timeline
+
+- **March–June 2026:** My cybersecurity studies covered ethical testing methodologies, controlled network and web assessment, HTTP and session security, vulnerability analysis and security data analytics.
+- **December 2026 onward:** This portfolio revisits those topics with reproducible implementations, synthetic test environments, recorded results, remediation reports and automated tests. These published versions are current implementations, not archived copies of earlier coursework.
+
 ## Demonstrated projects
 
 | Project | Security competency | Verified evidence |

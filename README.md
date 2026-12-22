@@ -6,6 +6,8 @@ Each project explains what it does, where it is useful, how to run it, and what 
 
 ## Penetration testing
 
+My penetration-testing studies from March to June 2026 covered ethical assessment, network service discovery, vulnerability analysis, web security and access-control concepts. The current portfolio contains independently reproducible implementations published from December 2026 onward, revisiting and extending those topics.
+
 [Explore my Penetration Testing Portfolio](penetration-testing/) — my assessment methodology, junior-tester skills roadmap, verified evidence and remediation reports.
 
 ## Projects
