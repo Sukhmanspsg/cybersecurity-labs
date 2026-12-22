@@ -85,4 +85,4 @@ All 18 unit and CLI tests passed locally on Python 3.12. The GitHub Actions work
 - Account-level correlation, source-specific adapters, alert suppression and SIEM integration are potential future extensions.
 - Real environments require authorization, secure log handling, appropriate thresholds and operational validation before relying on alerts.
 
-This is an AI-assisted, tested security utility with synthetic demonstration data, not a production-validated monitoring service.
+This is a tested security utility with synthetic demonstration data, not a production-validated monitoring service.

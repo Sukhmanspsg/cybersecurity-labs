@@ -123,4 +123,4 @@ For critical infrastructure, use exported configurations or approved offline sna
 - No central deployment, remote collector, alert transport, automatic remediation or key rotation is implemented. Use a protected versioned baseline store to reduce replay risk and a managed key service for larger deployments.
 - A clean report is limited to observed file attributes, does not imply absence of compromise, and cannot attest a compromised kernel. No real production deployment or live incident investigation is claimed; the demonstration and test data are synthetic.
 
-Implementation and verification are AI-assisted, with reproducible code and test evidence.
+The implementation is accompanied by reproducible code and test evidence.

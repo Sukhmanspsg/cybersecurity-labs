@@ -35,4 +35,4 @@ The project-specific READMEs include usage instructions, example output, technic
 - Responsible handling of authorized security data.
 - Clear limitations and recommendations for operational deployment.
 
-Projects are developed with AI assistance. The examples use synthetic data; they do not claim live incident investigations or production deployments.
+The examples use synthetic data; they do not claim live incident investigations or production deployments.
