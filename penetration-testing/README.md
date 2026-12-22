@@ -9,6 +9,8 @@ My approach is grounded in authorised testing, reproducible evidence and clear c
 | Project | Security competency | Verified evidence |
 | --- | --- | --- |
 | [API Object-Level Authorisation Assessment](api-authorization-assessment/) | Access control, role and tenant isolation, assessment methodology, remediation and retesting | [16 scenario results](api-authorization-assessment/evidence/assessment.json), [assessment report](api-authorization-assessment/REPORT.md), 12 automated tests |
+| [HTTP Security Configuration Assessment](http-security-assessment/) | HTTP response inspection, security headers, cookie attributes, configuration remediation | [7 requirement results](http-security-assessment/evidence/result.json), [assessment report](http-security-assessment/REPORT.md), 12 automated tests |
+| [Local TCP Service Exposure Assessment](local-service-exposure/) | Scoped TCP connectivity checks, expected service inventory, exposure findings and retest | [3 endpoint results](local-service-exposure/evidence/result.json), [assessment report](local-service-exposure/REPORT.md), 10 automated tests |
 
 ## Skills roadmap
 
@@ -16,9 +18,9 @@ This roadmap distinguishes current evidence from future development; planned wor
 
 | Area | What I want to demonstrate | Planned evidence |
 | --- | --- | --- |
-| Networking and reconnaissance | TCP/IP, subnetting, DNS, HTTP/TLS, service inventory and scoped discovery | Authorised local service inventory and exposure report |
+| Networking and reconnaissance | TCP/IP, subnetting, DNS, HTTP/TLS, service inventory and scoped discovery | Local TCP service exposure assessment (completed project above); packet analysis and wider scoped inventories planned |
 | Linux and Windows security | Permissions, identity, configuration, processes, logs and hardening | Local configuration assessment and remediation verification |
-| Web application security | Authentication, session management, access control and input validation | Isolated applications, reproducible test matrices and secure fixes |
+| Web application security | Authentication, session management, access control and input validation | HTTP security configuration assessment (completed project above); further isolated applications and test matrices planned |
 | API security | Object/role/tenant authorisation, abuse cases, schema and rate-limit design | API authorisation assessment (completed project above); further safe test projects |
 | Vulnerability assessment | Distinguish scanner leads from verified findings; understand CVE/CVSS and context | Synthetic inventory prioritisation and evidence-backed findings |
 | Tooling | Familiarity with Burp Suite Community, Wireshark, Nmap and Python in explicitly authorised environments | Local-only methodology, packet analysis and test evidence |

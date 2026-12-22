@@ -1,0 +1,40 @@
+{
+  "scope": "self-created loopback HTTP fixtures only",
+  "original": {
+    "checks": {
+      "strict-csp": false,
+      "anti-framing": false,
+      "nosniff": false,
+      "referrer-policy": false,
+      "session-httponly": false,
+      "session-samesite": false,
+      "session-secure-attribute": false
+    },
+    "passed": 0,
+    "total": 7,
+    "failed": [
+      "anti-framing",
+      "nosniff",
+      "referrer-policy",
+      "session-httponly",
+      "session-samesite",
+      "session-secure-attribute",
+      "strict-csp"
+    ]
+  },
+  "revised": {
+    "checks": {
+      "strict-csp": true,
+      "anti-framing": true,
+      "nosniff": true,
+      "referrer-policy": true,
+      "session-httponly": true,
+      "session-samesite": true,
+      "session-secure-attribute": true
+    },
+    "passed": 7,
+    "total": 7,
+    "failed": []
+  },
+  "transport": "HTTP; TLS and browser cookie enforcement not tested"
+}

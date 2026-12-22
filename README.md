@@ -16,6 +16,8 @@ Each project explains what it does, where it is useful, how to run it, and what 
 | [File Integrity Monitor](file-integrity-monitor/) | Authenticates a baseline and detects added, missing, modified and permission-changed files. | Supports configuration assurance, post-change verification, SOC triage and offline critical infrastructure configuration checks. |
 | [LLMjacking Triage Monitor](labs/2026-12-22-llmjacking-monitor/) | Correlates AI usage, spend and identity churn. | Prioritises cloud incident investigations using synthetic audit events. |
 | [API Object-Level Authorisation Assessment](penetration-testing/api-authorization-assessment/) | Compares expected and observed permissions across 16 fictional cases, then retests remediated policy. | Demonstrates access-control assessment, evidence-based reporting and remediation verification. |
+| [HTTP Security Configuration Assessment](penetration-testing/http-security-assessment/) | Inspects real loopback HTTP responses against seven security requirements. | Web security configuration assessment and evidence-based retesting. |
+| [Local TCP Service Exposure Assessment](penetration-testing/local-service-exposure/) | Compares three owned local TCP endpoints with an approved service inventory. | Network exposure assessment and remediation verification. |
 
 ## Working with the tools
 

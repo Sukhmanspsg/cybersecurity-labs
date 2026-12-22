@@ -1,0 +1,51 @@
+{
+  "scope": "three self-created loopback endpoints",
+  "original": {
+    "services": [
+      {
+        "service": "approved-service",
+        "expected": "open",
+        "observed": "open",
+        "outcome": "pass"
+      },
+      {
+        "service": "admin-service",
+        "expected": "closed",
+        "observed": "open",
+        "outcome": "finding"
+      },
+      {
+        "service": "legacy-service",
+        "expected": "closed",
+        "observed": "closed",
+        "outcome": "pass"
+      }
+    ],
+    "findings": 1,
+    "inconclusive": 0
+  },
+  "revised": {
+    "services": [
+      {
+        "service": "approved-service",
+        "expected": "open",
+        "observed": "open",
+        "outcome": "pass"
+      },
+      {
+        "service": "admin-service",
+        "expected": "closed",
+        "observed": "closed",
+        "outcome": "pass"
+      },
+      {
+        "service": "legacy-service",
+        "expected": "closed",
+        "observed": "closed",
+        "outcome": "pass"
+      }
+    ],
+    "findings": 0,
+    "inconclusive": 0
+  }
+}
