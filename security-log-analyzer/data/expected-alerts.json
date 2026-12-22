@@ -1,0 +1,10 @@
+[
+  {
+    "rule": "repeated_authentication_failure",
+    "source_ip": "192.0.2.10",
+    "timestamp": "2026-01-01T00:04:00+00:00",
+    "window_start": "2026-01-01T00:00:00+00:00",
+    "failed_attempts": 5,
+    "window_minutes": 5
+  }
+]
