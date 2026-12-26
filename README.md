@@ -10,6 +10,13 @@ From March to June 2026, I worked on practical cybersecurity implementations and
 
 [Explore my Penetration Testing Portfolio](penetration-testing/) — my assessment methodology, junior-tester skills roadmap, verified evidence and remediation reports.
 
+## Browse by focus
+
+- SOC/IR and forensics — [Route recovery check](labs/2026-12-27-route-recovery/), [log analysis](security-log-analyzer/), [file integrity](file-integrity-monitor/)
+- Cloud and AI security — [LLM usage monitoring](labs/2026-12-22-llmjacking-monitor/)
+- Authorised defensive assessments and DevSecOps — [HTTP controls](penetration-testing/http-security-assessment/) and [API access checks](penetration-testing/api-authorization-assessment/)
+- GRC — [Change review evidence](labs/2026-12-27-route-recovery/#synthetic-investigation-report)
+
 ## Projects
 
 | Project | What it does | Real-world application |

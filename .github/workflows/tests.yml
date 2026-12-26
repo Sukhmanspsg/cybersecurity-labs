@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        project: ["security-log-analyzer", "file-integrity-monitor", "labs/2026-12-22-llmjacking-monitor", "penetration-testing/api-authorization-assessment", "penetration-testing/http-security-assessment", "penetration-testing/local-service-exposure"]
+        project: ["labs/2026-12-27-route-recovery", "security-log-analyzer", "file-integrity-monitor", "labs/2026-12-22-llmjacking-monitor", "penetration-testing/api-authorization-assessment", "penetration-testing/http-security-assessment", "penetration-testing/local-service-exposure"]
         python-version: ["3.10", "3.11", "3.12", "3.13"]
     defaults:
       run:
